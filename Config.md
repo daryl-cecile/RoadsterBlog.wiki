@@ -9,7 +9,7 @@ can be done by updating the `config.xml` file in the _support_ folder.
 #### Database Config.xml options
 
 | Config tag |  Details  |
-|: --- :|: --- :|
+| --- | --- |
 | database.host | Database host Address |
 | database.user | Database username |
 | database.pass | Database password |
