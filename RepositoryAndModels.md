@@ -1,4 +1,4 @@
-[Home](Home.mdndex.php) / Repository And Models
+[Home](Home) / Repository And Models
 
 ## Repo and Models
 
@@ -6,7 +6,7 @@ _RoadsterBlog_ comes with a base repository and database connector by default. A
 
 Once your table is set up and its relevant data model components are created, you can use the repository to _add_, _remove_, _update_ and _get_ articles from your database.
 
-Check out [Getting an article](GetArticle.mdhp) to find out how to make use of this to get data from the database
+Check out [Getting an article](GetArticle) to find out how to make use of this to get data from the database
 
 #### Creating a data model
 

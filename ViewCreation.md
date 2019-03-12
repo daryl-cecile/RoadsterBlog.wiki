@@ -1,4 +1,4 @@
-[Home](Home.mdndex.php) / View Creation
+[Home](Home) / View Creation
 
 
 

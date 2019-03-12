@@ -1,4 +1,4 @@
-[Home](Home.md) / Get Article
+[Home](Home) / Get Article
 
 ## Getting an article
 

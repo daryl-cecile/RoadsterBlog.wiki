@@ -1,4 +1,4 @@
-[Home](Home.mdndex.php) / Routing
+[Home](Home) / Routing
 
 ## Patterns
 

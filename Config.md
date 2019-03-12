@@ -1,4 +1,4 @@
-[Home](Home.md) / Config
+[Home](Home) / Config
 
 ## Configuration
 
